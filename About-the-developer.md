@@ -1,6 +1,5 @@
-Welcome to the first page of the BrawlStars-ComputerVision wiki! As you already hopefully read in the introduction, we will go over my visuals for this project!
+Welcome to the first page of the BrawlStars-ComputerVision wiki! As mentioned in the introduction, let's dive into the visual components of this project.
 
-
-Everything in the entirety of this project is 100% completely open-source as I am a huge believer in making things accessible to anyone! When I first released this project, I did not release documentation for my work and I apologize because I have been busy. This project might not be friendly to those who are non-developers or lack an understanding of how code works, and originally as a programmer myself, my original goal was to just create this project out of pure education.
+Everything in this project is 100% completely open-source, as I am a firm believer in making things accessible to anyone. When I initially released this project, documentation was unfortunately lacking - I apologize for this oversight, as I have been preoccupied with other matters. It's important to acknowledge that this project may not be particularly newcomer-friendly for non-developers or those without a strong understanding of code. Originally, as a programmer myself, my goal was simply to create this project purely for educational purposes.
 
  
