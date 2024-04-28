@@ -1,1 +1,1 @@
-welcome to my first front page
+Welcome to the home page, please select one of the tabs to learn about something. If you cannot find what you are looking for, please create an issue and I will get back to you soon! Remember, the community can help out too.
